@@ -1,7 +1,9 @@
-shellEmulator: true
-
-onlyBuiltDependencies:
-  - "@swc/core"
-  - simple-git-hooks
 ignoredBuiltDependencies:
   - esbuild
+
+onlyBuiltDependencies:
+  - '@swc/core'
+  - oxc-resolver
+  - simple-git-hooks
+
+shellEmulator: true
