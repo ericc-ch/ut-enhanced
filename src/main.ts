@@ -6,8 +6,7 @@ import { loginRegex, loginScript } from "./routes/login"
 
 const routes: Array<[RegExp, () => void]> = []
 
-routes.push([loginRegex, loginScript])
-routes.push([dashboardRegex, dashboardScript])
+routes.push([loginRegex, loginScript], [dashboardRegex, dashboardScript])
 
 function handleRouteChange(): void {
   const currentPath = globalThis.location.pathname
